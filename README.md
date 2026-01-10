@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi there I'm Krishna👋
 
-<!--
-**krishnasingh281/krishnasingh281** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a developer passionate about bridging the gap between High-level AI and Low-level Systems. Currently, I'm focusing on Machine Learning and Network Protocols.
 
-Here are some ideas to get you started:
+🔭 Currently working on: [Intelligent SDLC Assistant / Universal Translator]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Education: [B.TECH/2027]
+
+🛠️ Tech Stack: > - Languages: C, Python, Verilog, MATLAB
+
+  - Frameworks: Django, Flask, TensorFlow/Keras
+
+  - Tools: Linux, Git, Wireshark
+
+🎯 Goal: Preparing for Google Summer of Code (GSoC) 2026.
+
+📫 How to reach me: https://www.linkedin.com/in/krishna-singh-b5586228b | krishnasingh.iccjee@gmail.com
