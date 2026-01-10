@@ -1,6 +1,8 @@
 ## Hi there I'm Krishna👋
 
-I am a developer passionate about bridging the gap between High-level AI and Low-level Systems. Currently, I'm focusing on Machine Learning and Network Protocols.
+🧠 High-Level AI | ⚙️ Low-Level Systems
+
+I am a developer passionate about bridging the gap between High-level AI and Low-level Systems. Currently, I'm focusing on Machine Learning and Automation.
 
 🔭 Currently working on: [Intelligent SDLC Assistant / Universal Translator]
 
@@ -8,11 +10,11 @@ I am a developer passionate about bridging the gap between High-level AI and Low
 
 🛠️ Tech Stack: > 
 
-  - Languages: C, Python, Verilog, MATLAB
+  - Languages: C, Python, MATLAB
 
   - Frameworks: Django, Flask, TensorFlow/Keras
 
-  - Tools: Linux, Git, Wireshark
+  - Tools: Linux, Git
 
 🎯 Goal: Preparing for Google Summer of Code (GSoC) 2026.
 
