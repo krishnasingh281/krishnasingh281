@@ -6,7 +6,9 @@ I am a developer passionate about bridging the gap between High-level AI and Low
 
 🎓 Education: [B.TECH/2027]
 
-🛠️ Tech Stack: > - Languages: C, Python, Verilog, MATLAB
+🛠️ Tech Stack: > 
+
+  - Languages: C, Python, Verilog, MATLAB
 
   - Frameworks: Django, Flask, TensorFlow/Keras
 
